@@ -1,0 +1,19 @@
+//
+//  AvacadoTests.swift
+//  AvacadoTests
+//
+//  Created by Dhruv Patel on 02/12/26.
+//
+
+import Testing
+@testable import Avacado
+
+struct AvacadoTests {
+
+    @Test func example() async throws {
+        // Write your test here and use APIs like `#expect(...)` to check expected conditions.
+        // Swift Testing Documentation
+        // https://developer.apple.com/documentation/testing
+    }
+
+}
