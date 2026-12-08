@@ -27,7 +27,7 @@
                                 </constraints>
                             </imageView>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="AVOCADOS" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="b43-l6-RzZ">
-                                <rect key="frame" x="85.666666666666671" y="580" width="221.66666666666663" height="51.333333333333371"/>
+                                <rect key="frame" x="85.666666666666671" y="570" width="221.66666666666663" height="51.333333333333371"/>
                                 <fontDescription key="fontDescription" name="Charter-Bold" family="Charter" pointSize="42"/>
                                 <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <nil key="highlightedColor"/>
@@ -37,7 +37,7 @@
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
                             <constraint firstItem="rux-I7-qPQ" firstAttribute="centerY" secondItem="5EZ-qb-Rvc" secondAttribute="centerY" id="Tzg-k7-71z"/>
-                            <constraint firstItem="b43-l6-RzZ" firstAttribute="top" secondItem="rux-I7-qPQ" secondAttribute="bottom" constant="34" id="Xvn-nW-ZF1"/>
+                            <constraint firstItem="b43-l6-RzZ" firstAttribute="top" secondItem="rux-I7-qPQ" secondAttribute="bottom" constant="24" id="Xvn-nW-ZF1"/>
                             <constraint firstAttribute="trailing" secondItem="WPe-rj-4ii" secondAttribute="trailing" id="dTw-E1-LpP"/>
                             <constraint firstItem="WPe-rj-4ii" firstAttribute="leading" secondItem="5EZ-qb-Rvc" secondAttribute="leading" id="f8Z-3L-gW5"/>
                             <constraint firstItem="rux-I7-qPQ" firstAttribute="centerX" secondItem="5EZ-qb-Rvc" secondAttribute="centerX" id="i7A-uU-QAB"/>
