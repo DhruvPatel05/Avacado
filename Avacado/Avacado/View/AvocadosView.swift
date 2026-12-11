@@ -13,6 +13,8 @@ struct AvocadosView: View {
     }
 }
 
-#Preview {
-    AvocadosView()
+struct AvocadosView_Previews: PreviewProvider {
+    static var previews: some View {
+        AvocadosView()
+    }
 }
