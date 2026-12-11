@@ -20,6 +20,9 @@ struct AppView: View {
     }
 }
 
-#Preview {
-    AppView()
+struct AppView_Previews: PreviewProvider {
+    static var previews: some View {
+        AppView()
+    }
 }
+
