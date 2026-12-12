@@ -15,7 +15,16 @@ struct AppView: View {
                     Image("tabicon-branch")
                     Text("Avocados")
                 })
-            
+            ContentView()
+                .tabItem({
+                    Image("tabicon-book")
+                    Text("Recipes")
+                })
+            RipeningStagingView()
+                .tabItem({
+                    Image("tabicon-avocado")
+                    Text("Ripening")
+                })
         }
         .edgesIgnoringSafeArea(.top)
         .accentColor(Color.primary)
