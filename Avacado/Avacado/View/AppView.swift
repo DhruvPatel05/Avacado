@@ -25,6 +25,11 @@ struct AppView: View {
                     Image("tabicon-avocado")
                     Text("Ripening")
                 })
+            SettingsView()
+                .tabItem({
+                    Image("tabicon-settings")
+                    Text("Settings")
+                })
         }
         .edgesIgnoringSafeArea(.top)
         .accentColor(Color.primary)
