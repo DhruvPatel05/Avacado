@@ -9,7 +9,14 @@ import SwiftUI
 
 struct AvocadosView: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        VStack {
+            Spacer()
+            Text("Avocados")
+            Spacer()
+        }
+        .background(
+            Image("background")
+        )
     }
 }
 
