@@ -12,6 +12,11 @@ struct AvocadosView: View {
         VStack {
             Spacer()
             Image("avocado")
+                .resizable()
+                .aspectRatio(contentMode: .fit)
+                .frame(width: 240, height: 240,alignment: .center)
+                .shadow(color: Color("ColorBlackTransparentDark"),radius: 12,x:0,y:8)
+            
             Text("Avocados")
             Spacer()
         }
