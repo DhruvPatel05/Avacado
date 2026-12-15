@@ -24,7 +24,8 @@ struct AvocadosView: View {
                 .shadow(color: Color("ColorBlackTransparentDark"),radius: 4,x:0,y:4)
                 .lineLimit(nil)
                 .font(.system(.headline, design: .serif))
-                
+                .foregroundColor(Color("ColorGreenLight"))
+                .padding(.bottom, 10)
             
           }
             Spacer()
