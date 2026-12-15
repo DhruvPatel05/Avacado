@@ -25,7 +25,9 @@ struct AvocadosView: View {
                 .lineLimit(nil)
                 .font(.system(.headline, design: .serif))
                 .foregroundColor(Color("ColorGreenLight"))
-                .padding(.bottom, 10)
+                .multilineTextAlignment(.center)
+                .lineSpacing(8)
+                .frame(maxWidth: 640,minHeight: 120)
             
           }
             Spacer()
