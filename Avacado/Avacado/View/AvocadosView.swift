@@ -8,6 +8,10 @@
 import SwiftUI
 
 struct AvocadosView: View {
+    // MARK: - PROPERTIES
+    
+    @State private var plusAnimation: Bool = false
+    
     var body: some View {
         VStack {
             Spacer()
@@ -16,6 +20,8 @@ struct AvocadosView: View {
                 .aspectRatio(contentMode: .fit)
                 .frame(width: 240, height: 240,alignment: .center)
                 .shadow(color: Color("ColorBlackTransparentDark"),radius: 12,x:0,y:8)
+                .scaleEffect(self.plusAnimation ? 1.0 : 0.9)
+                .opacity(self.plusAnimation ? 1.0 : 0.9)
             VStack {
             Text("Avocados")
                 .font(.system(size:42,weight:.bold,design: .serif))
@@ -47,5 +53,8 @@ struct AvocadosView: View {
 struct AvocadosView_Previews: PreviewProvider {
     static var previews: some View {
         AvocadosView()
+            .previewDevice("iPhone 11 Pro")
+            .environment(\.colorScheme, .dark)
+        
     }
 }
