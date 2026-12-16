@@ -22,6 +22,10 @@ struct AvocadosView: View {
                 .foregroundColor(Color.white)
                 .padding()
                 .shadow(color: Color("ColorBlackTransparentDark"),radius: 4,x:0,y:4)
+                Text("""
+                    Creamy, green, and full of nutrients!
+                    Avocado is a powerhouse integredient at any meal. Enjoy these handpicked avocado recipes for breakfast, lunch, dinner and more!
+                    """)
                 .lineLimit(nil)
                 .font(.system(.headline, design: .serif))
                 .foregroundColor(Color("ColorGreenLight"))
