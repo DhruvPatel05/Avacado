@@ -23,8 +23,9 @@ struct AvocadosView: View {
                 .scaleEffect(self.pulsateAnimation ? 1.0 : 0.9)
                 .opacity(self.pulsateAnimation ? 1.0 : 0.9)
                 .scaleEffect(self.pulsateAnimation ? 1.0 : 0.9)
+                .animation(Animation.easeInOut(duration: 1.5).repeatForever(autoreverses: true))
             VStack {
-            Text("Avocados")
+                Text("Avocados".uppercased())
                 .font(.system(size:42,weight:.bold,design: .serif))
                 .foregroundColor(Color.white)
                 .padding()
