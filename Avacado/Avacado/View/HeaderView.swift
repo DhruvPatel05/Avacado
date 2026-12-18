@@ -9,7 +9,10 @@ import SwiftUI
 
 struct HeaderView: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        ZStack {
+            Text("Avocado")
+        }
+        .frame(width:480,height:320,alignment:.center)
     }
 }
 
