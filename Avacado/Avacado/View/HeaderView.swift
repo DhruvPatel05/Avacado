@@ -23,8 +23,14 @@ struct HeaderView: View {
                     .font(.footnote)
                     .lineLimit(2)
                     .multilineTextAlignment(.leading)
-
+                    .foregroundColor(Color.white)
+                    .shadow(radius: 3)
             }
+            .padding(.vertical,0)
+            .padding(.horizontal,20)
+            .frame(width:281,height:105)
+            .background(Color("ColorBlackTransparentLight"))
+
         }
         .frame(width:480,height:320,alignment:.center)
     }
