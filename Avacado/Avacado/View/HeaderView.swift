@@ -8,6 +8,10 @@
 import SwiftUI
 
 struct HeaderView: View {
+    // MARK: - PROPERTIES
+    
+    @State private var showHeadline: Bool = false
+    
     var body: some View {
         ZStack {
             Image("avocado-slice-1")
@@ -17,7 +21,7 @@ struct HeaderView: View {
                 Rectangle()
                     .fill(Color("ColorGreenLight"))
                     .frame(width: 4)
-                VStack {
+                VStack (alignment: .leading,spacing:6) {
                     Text("Avocado")
                         .font(.system(.title, design: .serif))
                         .foregroundColor(.white)
