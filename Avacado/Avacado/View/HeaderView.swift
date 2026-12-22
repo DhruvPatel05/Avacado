@@ -48,9 +48,9 @@ struct HeaderView: View {
             .frame(width: 285,height: 185,alignment: .center)
             .offset(x:-66,y: showHeadline ? 75 : 220)
             .animation(slideInAnimation)
-            .onAppear {
+            .onAppear(perform : {
                 self.showHeadline.toggle()
-            }
+            })
         }
         .frame(width:480,height:320,alignment:.center)
     }
