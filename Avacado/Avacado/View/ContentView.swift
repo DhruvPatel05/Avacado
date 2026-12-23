@@ -9,27 +9,31 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-//        VStack {
-//            Image(systemName: "globe")
-//                .imageScale(.large)
-//                .foregroundStyle(.tint)
-//            Text("Hello, world!")
-//        }
-//        .padding()
         ScrollView(.vertical, showsIndicators: false) {
             VStack(alignment: .center, spacing: 20) {
-                VStack {
-                    Text("All About Avocados")
-                        .font(.system(.title,design: .serif))
-                        .fontWeight(.bold)
-                        .foregroundColor(Color("ColorGreenAdaptive"))
-                        .padding(8)
-                    Text("Everything you wanted to know about avocados, but were too afraid to ask.")
-                        .font(.system(.title,design: .serif))
-                        .foregroundColor(.gray)
+                // MARK: - HEADER
+                HeaderView()
+                // MARK: - FOOTER
+                
+                VStack(alignment: .center, spacing: 20) {
+                    VStack {
+                        Text("All About Avocados")
+                            .font(.system(.title,design: .serif))
+                            .fontWeight(.bold)
+                            .foregroundColor(Color("ColorGreenAdaptive"))
+                            .padding(8)
+                        Text("Everything you wanted to know about avocados, but were too afraid to ask.")
+                            .font(.system(.title,design: .serif))
+                            .foregroundColor(.gray)
+                    }
                 }
+                .frame(maxWidth:640)
+                .padding()
+                .padding(.bottom,85)
             }
         }
+        .edgesIgnoringSafeArea(.all)
+        .padding(0)
     }
 }
 
