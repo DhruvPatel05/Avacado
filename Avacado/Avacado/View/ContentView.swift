@@ -18,10 +18,16 @@ struct ContentView: View {
 //        .padding()
         ScrollView(.vertical, showsIndicators: false) {
             VStack(alignment: .center, spacing: 20) {
-                Text("All About Avocados")
-                    .font(.system(.title,design: .serif))
-                    .fontWeight(.bold)
-                    .foregroundColor(Color("ColorGreenAdaptive"))
+                VStack {
+                    Text("All About Avocados")
+                        .font(.system(.title,design: .serif))
+                        .fontWeight(.bold)
+                        .foregroundColor(Color("ColorGreenAdaptive"))
+                        .padding(8)
+                    Text("Everything you wanted to know about avocados, but were too afraid to ask.")
+                        .font(.system(.title,design: .serif))
+                        .foregroundColor(.gray)
+                }
             }
         }
     }
