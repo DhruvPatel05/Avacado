@@ -12,7 +12,11 @@ struct ContentView: View {
         ScrollView(.vertical, showsIndicators: false) {
             VStack(alignment: .center, spacing: 20) {
                 // MARK: - HEADER
-                HeaderView()
+                ScrollView(.horizontal,showsIndicators: false) {
+                    HStack(alignment: .top, spacing: 0) {
+                        HeaderView()
+                    }
+                }
                 // MARK: - FOOTER
                 
                 VStack(alignment: .center, spacing: 20) {
