@@ -9,10 +9,18 @@ import SwiftUI
 
 struct DishesView: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        HStack() {
+            
+        }
+        .font(.system(.callout,design: .serif))
+        .foregroundColor(Color.gray)
     }
 }
 
-#Preview {
-    DishesView()
+struct DishesView_Previews: PreviewProvider {
+    static var previews: some View {
+        DishesView()
+            .previewLayout(.fixed(width: 414, height: 280))
+    }
+    
 }
