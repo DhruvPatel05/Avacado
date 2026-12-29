@@ -10,6 +10,7 @@ import SwiftUI
 struct DishesView: View {
     var body: some View {
         HStack() {
+            // 1st Row
             VStack {
                 HStack() {
                     Image("icon-toasts")
@@ -19,28 +20,29 @@ struct DishesView: View {
                     Text("Toasts")
                     
                 }
+                Divider()
                 HStack() {
-                    Image("icon-toasts")
+                    Image("icon-tacos")
                         .resizable()
                         .modifier(IconModifier())
                     Spacer()
-                    Text("Toasts")
+                    Text("Tacos")
                     
                 }
                 HStack() {
-                    Image("icon-toasts")
+                    Image("icon-salads")
                         .resizable()
                         .modifier(IconModifier())
                     Spacer()
-                    Text("Toasts")
+                    Text("Salads")
                     
                 }
                 HStack() {
-                    Image("icon-toasts")
+                    Image("icon-halfavo")
                         .resizable()
                         .modifier(IconModifier())
                     Spacer()
-                    Text("Toasts")
+                    Text("Spreads")
                     
                 }
             }
