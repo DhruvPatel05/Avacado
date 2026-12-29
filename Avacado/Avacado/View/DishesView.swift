@@ -29,6 +29,7 @@ struct DishesView: View {
                     Text("Tacos")
                     
                 }
+                Divider()
                 HStack() {
                     Image("icon-salads")
                         .resizable()
@@ -37,6 +38,7 @@ struct DishesView: View {
                     Text("Salads")
                     
                 }
+                Divider()
                 HStack() {
                     Image("icon-halfavo")
                         .resizable()
@@ -47,16 +49,52 @@ struct DishesView: View {
                 }
             }
             
-           Image(systemName: "heart.circle")
-            
-           HStack() {
-                Text("Guacamole")
-               Spacer()
-               Image("icon-guacamole")
-                   .resizable()
-                   .modifier(IconModifier())
+            // 2nd Column
+            VStack {
+                HStack {
+                    Divider()
+                }
+                Image(systemName: "heart.circle")
+                HStack {
+                    Divider()
+                }
             }
-        }
+            
+            // 3rd Coloumn
+            VStack {
+                HStack() {
+                    Text("Guacamole")
+                    Spacer()
+                    Image("icon-guacamole")
+                        .resizable()
+                        .modifier(IconModifier())
+                }
+                Divider()
+                HStack() {
+                    Text("Sandwich")
+                    Spacer()
+                    Image("icon-sandwiches")
+                        .resizable()
+                        .modifier(IconModifier())
+                }
+                Divider()
+                HStack() {
+                    Text("Soup")
+                    Spacer()
+                    Image("icon-soup")
+                        .resizable()
+                        .modifier(IconModifier())
+                }
+                Divider()
+                HStack() {
+                    Text("Smoothie")
+                    Spacer()
+                    Image("icon-smoothies")
+                        .resizable()
+                        .modifier(IconModifier())
+                }
+            }
+    }
         .font(.system(.callout,design: .serif))
         .foregroundColor(Color.gray)
     }
