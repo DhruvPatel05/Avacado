@@ -9,9 +9,9 @@ import SwiftUI
 
 struct DishesView: View {
     var body: some View {
-        HStack() {
+        HStack(alignment: .center,spacing:4) {
             // 1st Row
-            VStack {
+            VStack(alignment: .leading,spacing:4) {
                 HStack() {
                     Image("icon-toasts")
                         .resizable()
@@ -50,18 +50,21 @@ struct DishesView: View {
             }
             
             // 2nd Column
-            VStack {
+            VStack(alignment: .center,spacing:16) {
                 HStack {
                     Divider()
                 }
                 Image(systemName: "heart.circle")
+                    .font(Font.title.weight(.ultraLight))
+                    .imageScale(.large)
+                
                 HStack {
                     Divider()
                 }
             }
             
             // 3rd Coloumn
-            VStack {
+            VStack (alignment: .trailing,spacing:4){
                 HStack() {
                     Text("Guacamole")
                     Spacer()
