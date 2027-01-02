@@ -35,6 +35,11 @@ struct FactsView: View {
                     .fill(LinearGradient(gradient: Gradient(colors:[Color("ColorGreenMedium"),Color("ColorGreenLight")]), startPoint: .trailing, endPoint: .leading))
                     .frame(width: 82,height:82,alignment: .center)
             )
+            .background(
+                Circle()
+                    .fill(Color("ColorAppearanceAdaptive"))
+                    .frame(width: 82,height:82,alignment: .center)
+            )
             .offset(x: -150)
         
     }
